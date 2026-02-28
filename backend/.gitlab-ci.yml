@@ -1,0 +1,23 @@
+stages:
+  - build
+  - deploy
+
+# งานที่ 1: ทดสอบว่า Runner ทำงานได้จริง
+test_runner_job:
+  stage: build
+  tags:
+    - my-runner  # 👈 ตรงนี้สำคัญมาก ต้องตรงกับป้ายสีฟ้าในรูปของคุณ
+  script:
+    - echo "🎉 สวัสดี! ฉันคือ GitLab Runner ของคุณ กำลังเริ่มทำงาน..."
+    - echo "กำลังเช็คเวอร์ชันของ Node.js..."
+    - node -v
+    - npm -v
+
+# งานที่ 2: จำลองการอัปเดตระบบ
+deploy_job:
+  stage: deploy
+  tags:
+    - my-runner
+  script:
+    - echo "🚀 กำลังนำโค้ดล่าสุดไปอัปเดตบนเซิร์ฟเวอร์..."
+    - echo "Deploy สำเร็จ!"

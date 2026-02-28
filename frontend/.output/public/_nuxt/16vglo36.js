@@ -1,0 +1,1 @@
+import{bE as a,ax as s,q as e}from"#entry";const u=a((o,i)=>{const t=s();if(t.token||t.hydrateFromStorage(),!t.isLogged)return e("/login");const r=(t.user?.role||"").toLowerCase();if(o.path.startsWith("/admin")&&r!=="admin")return e("/")});export{u as default};

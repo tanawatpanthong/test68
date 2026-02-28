@@ -1,0 +1,1 @@
+import{s,o as t,Q as e,b5 as n}from"#entry";function i(){const o=s(!1);return t(()=>{window.requestAnimationFrame(()=>{o.value=!0})}),{ssrBootStyles:e(()=>o.value?void 0:{transition:"none !important"}),isBooted:n(o)}}export{i as u};
